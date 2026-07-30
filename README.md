@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="https://github.com/kkjjkamal123">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=800&color=2D7FF9&center=true&vCenter=true&width=640&lines=Embedded+Systems+Engineer;Thermal+%26+CubeSat+R%26D;Computer+Vision+%26+Edge+AI;Aerospace+%E2%80%94+airframe+to+telemetry" alt="What I do" />
   </a>
 </p>
 
