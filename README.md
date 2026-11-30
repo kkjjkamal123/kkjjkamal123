@@ -8,13 +8,34 @@
 
 ---
 
+### 🏆 Highlights
+
+- 🥈 &nbsp;**Silver Medal, Aerial Robotics** at the **BRICS Hi-Tech Competition 2026** (Yekaterinburg, Russia), representing India with Bejin Paul J
+- 🥇 &nbsp;**1st Place, MathWorks Minidrone Competition India 2026** (Bangalore)
+- 🏁 &nbsp;National finalist at **NIDAR** with Team ENTITY · Semifinalist at **IRoC-U**
+- 🧩 &nbsp;Fix merged into **[llama.cpp](https://github.com/ggml-org/llama.cpp)** from ENTITY, an on-device LLM runtime for Arm phones
+
+---
+
 ### 🚀 About me
 
 - 🛰️ &nbsp;**Thermal Engineer @ ULOG3** — R&D on thermal management & battery systems for **CubeSat** platforms
 - 🛩️ &nbsp;Building a **Rocket** from airframe to telemetry
 - 🎓 &nbsp;B.E. Electronics & Communication @ **Chennai Institute of Technology**
-- 💬 &nbsp;Ask me about **embedded systems, computer vision, AI & aerospace**
+- 💬 &nbsp;Ask me about **drones, embedded systems, computer vision & on-device AI**
 - ✨ &nbsp;Check me out at **https://kkjj.me**
+
+---
+
+### 📌 Selected work
+
+| Project | What it is |
+|---|---|
+| [BRICS-HiTech-2026-Flying-Robotics](https://github.com/kkjjkamal123/BRICS-HiTech-2026-Flying-Robotics) | Autonomous forest-fire monitoring UAV — silver medal, BRICS Hi-Tech 2026 |
+| [minidrone-dash](https://github.com/kkjjkamal123/minidrone-dash) | Ground station for the MathWorks Minidrone Competition India 2026 |
+| [ENTITY](https://github.com/kkjjkamal123/ENTITY---Arm-Create-AI-Optimization-Challenge) | On-device LLM runtime for Arm Android phones, 47% faster than Arm's reference app |
+| [Ultstat](https://github.com/kkjjkamal123/Ultstat) | Menu-bar system monitor and battery charge limiter for Apple silicon Macs |
+| [Vox](https://github.com/kkjjkamal123/Vox) | Hands-free, on-device voice control for macOS |
 
 ---
 
