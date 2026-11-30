@@ -10,7 +10,7 @@
 
 ### 🏆 Highlights
 
-- 🥈 &nbsp;**Silver Medal, Aerial Robotics** at the **BRICS Hi-Tech Competition 2026** (Yekaterinburg, Russia), representing India with Bejin Paul J
+- 🥈 &nbsp;**Silver Medal, Aerial Robotics** at the **BRICS Hi-Tech Competition 2026** (Yekaterinburg, Russia)
 - 🥇 &nbsp;**1st Place, MathWorks Minidrone Competition India 2026** (Bangalore)
 - 🏁 &nbsp;National finalist at **NIDAR** with Team ENTITY · Semifinalist at **IRoC-U**
 - 🧩 &nbsp;Fix merged into **[llama.cpp](https://github.com/ggml-org/llama.cpp)** from ENTITY, an on-device LLM runtime for Arm phones
