@@ -10,10 +10,11 @@
 
 ### 🏆 Highlights
 
-- 🥈 &nbsp;**Silver Medal, Aerial Robotics** at the **BRICS Hi-Tech Competition 2026** (Yekaterinburg, Russia)
+- 🥈 &nbsp;**Silver Medal, Aerial Robotics** at the **BRICS Hi-Tech Competition 2026** (Yekaterinburg, Russia), and **1st in India's national ranking**
 - 🥇 &nbsp;**1st Place, MathWorks Minidrone Competition India 2026** (Bangalore)
 - 🏁 &nbsp;Semifinalist at **IRoC-U**
-- 🧩 &nbsp;Fix merged into **[llama.cpp](https://github.com/ggml-org/llama.cpp)** from ENTITY, an on-device LLM runtime for Arm phones
+- 🧩 &nbsp;Fix merged into **[llama.cpp](https://github.com/ggml-org/llama.cpp)** from ENTITY Chat, an on-device LLM runtime for Arm phones
+- 🏷️ &nbsp;**ENTITY** is my brand: ENTITY Chat, Bench, Shield, Voice and Acuity
 
 ---
 
@@ -33,9 +34,11 @@
 |---|---|
 | [BRICS-HiTech-2026-Flying-Robotics](https://github.com/kkjjkamal123/BRICS-HiTech-2026-Flying-Robotics) | Autonomous forest-fire monitoring UAV — silver medal, BRICS Hi-Tech 2026 |
 | [minidrone-dash](https://github.com/kkjjkamal123/minidrone-dash) | Ground station for the MathWorks Minidrone Competition India 2026 |
-| [ENTITY](https://github.com/kkjjkamal123/ENTITY---Arm-Create-AI-Optimization-Challenge) | On-device LLM runtime for Arm Android phones, 47% faster than Arm's reference app |
+| [ENTITY Chat](https://github.com/kkjjkamal123/ENTITY---Arm-Create-AI-Optimization-Challenge) | On-device LLM runtime for Arm Android phones, 47% faster than Arm's reference app |
+| [ENTITY Shield](https://github.com/kkjjkamal123/ENTITY-Shield) | On-device scam, phishing and threat detection for Android: 96.7% accuracy on unseen SMS, no cloud |
+| [Acuity](https://github.com/kkjjkamal123/acuity) | An eye exam for multimodal AI: where vision models stop reading documents |
 | [Ultstat](https://github.com/kkjjkamal123/Ultstat) | Menu-bar system monitor and battery charge limiter for Apple silicon Macs |
-| [Vox](https://github.com/kkjjkamal123/Vox) | Hands-free, on-device voice control for macOS |
+| [ENTITY Voice (Vox)](https://github.com/kkjjkamal123/Vox) | Hands-free, on-device voice control for macOS |
 
 ---
 
